@@ -2,11 +2,11 @@
 
 Welcome to the temporary document distribution repository for the Defense Language Institute English Language Center (DLIELC) testing phase. 
 
-This repository hosts course materials and documents formatted as secure **.pdc** files. 
+**This repository is for Unclassified use only.** Users must not upload any file or document containing Classified, CUI or PII.
 
 ## 📌 Important Notice Regarding File Formats
 
-The documents hosted here are encrypted using LockLizard Safeguard. **They cannot be opened in a standard web browser or standard PDF reader.** 
+The documents hosted here are encrypted using LockLizard Safeguard (.pdc file type). **They cannot be opened in a standard web browser or standard PDF reader.** 
 
 Attempting to click and view these files directly within GitHub will result in an error. You must download the files directly to your local machine.
 
